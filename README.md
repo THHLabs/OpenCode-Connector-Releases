@@ -1,2 +1,5 @@
-# OpenCode-Portable-Releases
-OpenCode Portable for Windows — downloads and signed updates
+# OpenCode Connector
+
+[Downloads en ondertekende updates voor Windows](https://github.com/THHLabs/OpenCode-Connector-Releases/releases)
+
+Pak de volledige opencode-connector-zip uit en open Start.exe.
